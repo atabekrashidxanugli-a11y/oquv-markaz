@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Ingliz tili (Umumiy)",
+    "category": "Tillar",
+    "level": "Boshlang'ich - Yuqori",
+    "duration": "6 oy",
+    "schedule": "Dush/Chor/Juma, 18:00",
+    "price": "450 000",
+    "teacherId": 1,
+    "description": "Nutq, grammatika va tinglab tushunish ko'nikmalarini kompleks rivojlantiruvchi kurs. Kichik guruhlarda, amaliy mashg'ulotlar asosida.",
+    "icon": "🇬🇧"
+  },
+  {
+    "id": 2,
+    "title": "IELTS tayyorlov",
+    "category": "Tillar",
+    "level": "O'rta - Yuqori",
+    "duration": "4 oy",
+    "schedule": "Sesh/Payshanba/Shanba, 19:00",
+    "price": "600 000",
+    "teacherId": 1,
+    "description": "IELTS imtihonining barcha 4 ta bo'limi (Listening, Reading, Writing, Speaking) bo'yicha intensiv tayyorgarlik.",
+    "icon": "📘"
+  },
+  {
+    "id": 3,
+    "title": "Python dasturlash asoslari",
+    "category": "IT",
+    "level": "Boshlang'ich",
+    "duration": "5 oy",
+    "schedule": "Dush/Chor/Juma, 17:00",
+    "price": "550 000",
+    "teacherId": 2,
+    "description": "Dasturlashga kirish, Python tili sintaksisi, algoritmlar va kichik loyihalar yaratish.",
+    "icon": "🐍"
+  },
+  {
+    "id": 4,
+    "title": "Frontend veb-dasturlash",
+    "category": "IT",
+    "level": "O'rta",
+    "duration": "6 oy",
+    "schedule": "Sesh/Payshanba, 18:30",
+    "price": "650 000",
+    "teacherId": 2,
+    "description": "HTML, CSS, JavaScript va React yordamida zamonaviy veb-saytlar yaratishni o'rganasiz.",
+    "icon": "💻"
+  },
+  {
+    "id": 5,
+    "title": "Matematika (Abituriyentlar uchun)",
+    "category": "Aniq fanlar",
+    "level": "Barcha darajalar",
+    "duration": "8 oy",
+    "schedule": "Har kuni, 16:00",
+    "price": "400 000",
+    "teacherId": 3,
+    "description": "OTM qabul imtihonlariga tayyorlaydigan, test va masalalar yechishga asoslangan kurs.",
+    "icon": "📐"
+  },
+  {
+    "id": 6,
+    "title": "Fizika",
+    "category": "Aniq fanlar",
+    "level": "O'rta - Yuqori",
+    "duration": "6 oy",
+    "schedule": "Dush/Chor/Juma, 15:00",
+    "price": "400 000",
+    "teacherId": 4,
+    "description": "Mexanika, elektr va optika bo'limlari nazariya va amaliyot uyg'unligida o'rgatiladi.",
+    "icon": "🔬"
+  },
+  {
+    "id": 7,
+    "title": "Rus tili",
+    "category": "Tillar",
+    "level": "Boshlang'ich - O'rta",
+    "duration": "5 oy",
+    "schedule": "Sesh/Payshanba/Shanba, 17:00",
+    "price": "400 000",
+    "teacherId": 5,
+    "description": "Kundalik muloqot va grammatikaga asoslangan, amaliyot ko'p bo'lgan kurs.",
+    "icon": "🇷🇺"
+  },
+  {
+    "id": 8,
+    "title": "Grafik dizayn (Figma, Photoshop)",
+    "category": "Dizayn",
+    "level": "Boshlang'ich",
+    "duration": "4 oy",
+    "schedule": "Sesh/Payshanba/Shanba, 15:00",
+    "price": "500 000",
+    "teacherId": 6,
+    "description": "Zamonaviy dizayn dasturlarida logotip, banner va UI dizayn yaratishni amaliy o'rganasiz.",
+    "icon": "🎨"
+  }
+]

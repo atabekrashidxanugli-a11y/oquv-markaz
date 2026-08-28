@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Nilufar Rashidova",
+    "subject": "Ingliz tili / IELTS",
+    "experience": "7 yil tajriba",
+    "bio": "CEFR C1, IELTS 8.0. Yuzlab o'quvchilarni IELTS 6.5+ natijaga olib chiqqan.",
+    "initials": "NR"
+  },
+  {
+    "id": 2,
+    "name": "Jasur Aliyev",
+    "subject": "Dasturlash (Python, Web)",
+    "experience": "5 yil tajriba",
+    "bio": "IT kompaniyalarida Full-stack dasturchi sifatida ishlagan, 100+ talaba tayyorlagan.",
+    "initials": "JA"
+  },
+  {
+    "id": 3,
+    "name": "Dilnoza Yusupova",
+    "subject": "Matematika",
+    "experience": "10 yil tajriba",
+    "bio": "OTM qabul imtihonlariga tayyorlash bo'yicha yetakchi o'qituvchi.",
+    "initials": "DY"
+  },
+  {
+    "id": 4,
+    "name": "Bobur Qodirov",
+    "subject": "Fizika",
+    "experience": "6 yil tajriba",
+    "bio": "Respublika fanlar olimpiadalari g'olibi, amaliy tajribalarga alohida e'tibor beradi.",
+    "initials": "BQ"
+  },
+  {
+    "id": 5,
+    "name": "Sevara Nazarova",
+    "subject": "Rus tili",
+    "experience": "8 yil tajriba",
+    "bio": "Muloqot ko'nikmalarini rivojlantirishga ixtisoslashgan o'qituvchi.",
+    "initials": "SN"
+  },
+  {
+    "id": 6,
+    "name": "Aziz Toshpulatov",
+    "subject": "Grafik dizayn",
+    "experience": "4 yil tajriba",
+    "bio": "Freelance dizayner, xalqaro loyihalar bilan ishlagan tajribaga ega.",
+    "initials": "AT"
+  }
+]
