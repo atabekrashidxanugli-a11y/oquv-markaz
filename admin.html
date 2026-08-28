@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Admin panel — Bilim Bosqichi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo"><span class="logo-mark">B</span> Bilim Bosqichi</a>
+    <div class="nav-cta">
+      <a href="index.html" class="btn btn-ghost btn-sm">Saytga qaytish</a>
+      <button id="logout-btn" class="btn btn-outline btn-sm" style="display:none;">Chiqish</button>
+    </div>
+  </div>
+</header>
+
+<main class="admin-shell">
+  <div class="container">
+
+    <!-- LOGIN -->
+    <div id="admin-login" class="admin-login">
+      <h3 style="margin-bottom:6px;">Admin panelga kirish</h3>
+      <p style="margin-bottom:22px; font-size:0.9rem;">Davom etish uchun admin parolini kiriting.</p>
+      <form id="login-form" class="form-grid">
+        <div class="field">
+          <label for="admin-password">Parol</label>
+          <input type="password" id="admin-password" required autocomplete="current-password" />
+        </div>
+        <div id="login-message" class="form-msg"></div>
+        <button type="submit" class="btn btn-primary">Kirish</button>
+      </form>
+      <p style="margin-top:18px; font-size:0.78rem; color:var(--graphite);">
+        Standart parol <code>.env</code> faylida <code>ADMIN_PASSWORD</code> sifatida belgilanadi.
+      </p>
+    </div>
+
+    <!-- ADMIN APP -->
+    <div id="admin-app" style="display:none; padding:40px 0 80px;">
+      <div class="section-head">
+        <p class="eyebrow">Boshqaruv paneli</p>
+        <h2>Salom, Admin 👋</h2>
+      </div>
+
+      <div class="admin-tabs">
+        <button class="tab-btn active" data-panel="panel-applications">📋 Arizalar</button>
+        <button class="tab-btn" data-panel="panel-courses">📘 Kurslar</button>
+        <button class="tab-btn" data-panel="panel-teachers">🧑‍🏫 O'qituvchilar</button>
+      </div>
+
+      <!-- ARIZALAR -->
+      <section id="panel-applications" class="admin-panel active">
+        <div class="admin-toolbar">
+          <h3 style="margin:0;">Kelib tushgan arizalar</h3>
+          <button class="btn btn-ghost btn-sm" id="refresh-applications">↻ Yangilash</button>
+        </div>
+        <div id="applications-table-wrap"><p class="loading-text">Yuklanmoqda...</p></div>
+      </section>
+
+      <!-- KURSLAR -->
+      <section id="panel-courses" class="admin-panel">
+        <div class="admin-toolbar">
+          <h3 style="margin:0;">Kurslarni boshqarish</h3>
+          <button class="btn btn-primary btn-sm" id="add-course-btn">+ Yangi kurs</button>
+        </div>
+        <div id="courses-table-wrap"><p class="loading-text">Yuklanmoqda...</p></div>
+      </section>
+
+      <!-- O'QITUVCHILAR -->
+      <section id="panel-teachers" class="admin-panel">
+        <div class="admin-toolbar">
+          <h3 style="margin:0;">O'qituvchilarni boshqarish</h3>
+          <button class="btn btn-primary btn-sm" id="add-teacher-btn">+ Yangi o'qituvchi</button>
+        </div>
+        <div id="teachers-table-wrap"><p class="loading-text">Yuklanmoqda...</p></div>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<!-- KURS MODAL -->
+<div class="modal-backdrop" id="course-modal-backdrop">
+  <div class="modal">
+    <button class="modal-close" data-close-modal="course">×</button>
+    <h3 id="course-modal-title">Yangi kurs qo'shish</h3>
+    <form id="course-form" class="form-grid">
+      <input type="hidden" id="course-id" />
+      <div class="field"><label for="course-title">Kurs nomi</label><input type="text" id="course-title" required /></div>
+      <div class="field"><label for="course-category">Kategoriya</label><input type="text" id="course-category" placeholder="masalan: Tillar, IT, Dizayn" required /></div>
+      <div class="field"><label for="course-icon">Belgi (emoji)</label><input type="text" id="course-icon" placeholder="📘" /></div>
+      <div class="field"><label for="course-duration">Davomiyligi</label><input type="text" id="course-duration" placeholder="masalan: 6 oy" /></div>
+      <div class="field"><label for="course-schedule">Dars jadvali</label><input type="text" id="course-schedule" placeholder="masalan: Dush/Chor/Juma, 18:00" /></div>
+      <div class="field"><label for="course-price">Narxi (so'm/oy)</label><input type="text" id="course-price" placeholder="masalan: 450 000" /></div>
+      <div class="field"><label for="course-teacher">Mas'ul o'qituvchi</label>
+        <select id="course-teacher"><option value="">Tanlanmagan</option></select>
+      </div>
+      <div class="field"><label for="course-description">Tavsif</label><textarea id="course-description" required></textarea></div>
+      <div id="course-form-message" class="form-msg"></div>
+      <button type="submit" class="btn btn-primary">Saqlash</button>
+    </form>
+  </div>
+</div>
+
+<!-- O'QITUVCHI MODAL -->
+<div class="modal-backdrop" id="teacher-modal-backdrop">
+  <div class="modal">
+    <button class="modal-close" data-close-modal="teacher">×</button>
+    <h3 id="teacher-modal-title">Yangi o'qituvchi qo'shish</h3>
+    <form id="teacher-form" class="form-grid">
+      <input type="hidden" id="teacher-id" />
+      <div class="field"><label for="teacher-name">To'liq ismi</label><input type="text" id="teacher-name" required /></div>
+      <div class="field"><label for="teacher-subject">Fan/yo'nalish</label><input type="text" id="teacher-subject" required /></div>
+      <div class="field"><label for="teacher-experience">Tajribasi</label><input type="text" id="teacher-experience" placeholder="masalan: 5 yil tajriba" /></div>
+      <div class="field"><label for="teacher-bio">Qisqacha ma'lumot</label><textarea id="teacher-bio"></textarea></div>
+      <div id="teacher-form-message" class="form-msg"></div>
+      <button type="submit" class="btn btn-primary">Saqlash</button>
+    </form>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
